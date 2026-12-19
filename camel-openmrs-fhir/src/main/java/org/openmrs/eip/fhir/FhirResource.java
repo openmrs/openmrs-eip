@@ -37,7 +37,7 @@ public enum FhirResource {
 	        "provider",
 	        "person",
 	        "person_name",
-            "person_attribute"),
+	        "person_attribute"),
 	
 	SERVICEREQUEST("direct:fhir-handler-servicerequest", "direct:fhir-servicerequest", "orders", "test_order"),
 	
