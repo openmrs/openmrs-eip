@@ -19,9 +19,16 @@ public enum FhirResource {
 	        "patient_identifier",
 	        "person",
 	        "person_address",
-	        "person_name"),
+	        "person_name",
+	        "person_attribute"),
 	
-	PERSON("direct:fhir-handler-person", "direct:fhir-person", "person", "person_address", "person_name"),
+	PERSON(
+	        "direct:fhir-handler-person",
+	        "direct:fhir-person",
+	        "person",
+	        "person_address",
+	        "person_name",
+	        "person_attribute"),
 	
 	PRACTITIONER(
 	        "direct:fhir-handler-practitioner",
@@ -29,7 +36,8 @@ public enum FhirResource {
 	        "users",
 	        "provider",
 	        "person",
-	        "person_name"),
+	        "person_name",
+	        "person_attribute"),
 	
 	SERVICEREQUEST("direct:fhir-handler-servicerequest", "direct:fhir-servicerequest", "orders", "test_order"),
 	
